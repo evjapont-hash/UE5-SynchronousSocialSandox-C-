@@ -4,7 +4,7 @@
 
 A server-authoritative multiplayer lobby prototype built in Unreal Engine 5 to demonstrate synchronous networked interactions, client-server state reconciliation, and applied 3D vector math.
 
-This project was built to test custom C++ character controllers and replicate physical interactions across a dedicated Listen Server environment.
+This project was built to test custom C++ character controllers and replicate physical interactions across a Listen Server session (one player hosts, others join as clients).
 
 ## Key Features
 
